@@ -1,0 +1,5 @@
+mi_path = "//div[normalize-space()='Model Interpretation']"
+fi_mod_path = "//div[normalize-space()='Feature Interpretation']"
+fi_op_path = "//span[@aria-label='Feature Importance']"
+importance_type_path = "//div[@id='mui-component-select-importance']"
+select_model_var = "//input[@placeholder='Select model variable']"

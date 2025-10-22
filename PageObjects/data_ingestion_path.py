@@ -1,0 +1,11 @@
+refresh_button= "//button[@aria-label='Refresh']"
+
+pre_processing_in_progress_status = "//div[@title='Pre-processing in progress. Please wait.']"
+pre_processing_completed_status = "(//div[@title='Pre-processing completed successfully.'])[1]"
+readytouse = "//span[text()='Mark ready to use']"
+popup_yes_button = "//button[contains(text(),'Yes')]"
+select_time_Variable ="(//input[@aria-label='Date'])[2]"
+time_variable_submit_button = "//button[text()='Submit']"
+click_on_dataset_path ="//div[@Title='Pre-processing completed successfully.']"
+dataset_marked_as_ready_use_successfully_path = "(//div[text()='Dataset marked as ready to use successfully.'])[2]"
+Click_on_Data_Prepration_Adjustment_path = "//span[text()='Data Preparation ']"

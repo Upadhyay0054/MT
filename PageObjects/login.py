@@ -1,0 +1,65 @@
+from configuration.credentials import username
+
+expected_login_page_title = "Launcher"
+xpath_login_page_title = "//title[normalize-space()='Nimbus']"
+css_login_form = 'div[id="loginFormCards"]'
+xpath_welcome = "//div[@title='Welcome to the Model Risk Ecosystem']"
+xpath_organization_text = "//div[@title='Please enter an organization to continue']"
+xpath_NimbusUno_button = "//div[@title='Nimbus']"
+xpath_your_credential_text = "//*[text()='Enter your credentials to access your account']"
+xpath_org_textbox = "//input[@placeholder='Enter organization name']"
+xpath_org_button = "//button[@aria-label='submit']//*[name()='svg']"
+xpath_login_button = "//button[contains(text(),'Login')]"
+xpath_get_started_account_text = "//h1[@id='kc-page-title' and normalize-space()='Sign in to your account']"
+xpath_your_client_text = "//*[text()='Sign in to your account']"
+# xpath_or_text = "//span[text()='OR']"
+xpath_username_textbox ="//input[@placeholder='Enter your email']"
+#  "//input[@name='username']" 
+
+xpath_password_textbox =  "//input[@placeholder='Enter your password']"
+# "//input[@name='password']"
+
+xpath_signin_button = "//button[normalize-space(text())='Sign In']"
+# "//input[@name='login'] "
+
+# xpath_login_with_AD_button = "//button[normalize-space()='Login with AD' and @type='submit']"
+xpath_forget_password = "//*[text()='Forgot password?']"
+xpath_remember_checkbox = '//*[@type="checkbox" and @id="remember"]'
+xpath_login_side_bar = "//canvas[@data-generated='false']"
+xpath_create_project_button = "//button[normalize-space()='+ Create Project']"
+xpath_username = f"//div[text()='{username}']"
+xpath_all_datasets = "//*[text() = 'All datasets']"
+xpath_all_projects = "//*[text() = 'All projects']"
+xpath_logout_link = "//li[normalize-space()='Logout']"
+xpath_profile_button = f"//*[@title='{username}' and @type='button']"
+xpath_popup = "//div[@id='notistack-snackbar']"
+
+# from configuration.credentials import username
+
+# expected_login_page_title = "Super Admin Panel"
+# xpath_login_page_title = "//title[normalize-space()='Nimbus']"
+# css_login_form = 'div[id="loginFormCards"]'
+# xpath_welcome = "//div[@title='Welcome to the Model Risk Ecosystem']"
+# xpath_get_started_now_text = "//div[@title='Please enter an organization to continue']"
+# xpath_NimbusUno_button = "//div[@title='Nimbus']"
+# xpath_your_credential_text = "//*[text()='Enter your credentials to access your account']"
+# xpath_org_textbox = "//input[@placeholder='Enter organization name']"
+# xpath_org_button = "//button[@aria-label='submit']//*[name()='svg']"
+# xpath_login_button = "//button[contains(text(),'Login')]"
+# xpath_get_started_account_text = "//h1[@id='kc-page-title' and normalize-space()='Sign in to your account']"
+# xpath_your_client_text = "//*[text()='Sign in to your account']"
+# # xpath_or_text = "//span[text()='OR']"
+# xpath_username_textbox = "//input[@placeholder='Enter your email']"
+# xpath_password_textbox = "//input[@placeholder='Enter your password']"
+# xpath_signin_button = "//input[@type='submit' and @value='Sign In']"
+# # xpath_login_with_AD_button = "//button[normalize-space()='Login with AD' and @type='submit']"
+# xpath_forget_password = "//*[text()='Forgot password?']"
+# xpath_remember_checkbox = '//*[@type="checkbox" and @id="remember"]'
+# xpath_login_side_bar = "//canvas[@data-generated='false']"
+# xpath_create_project_button = "//button[normalize-space()='+ Create Project']"
+# xpath_username = f"//div[text()='{username}']"
+# xpath_all_datasets = "//*[text() = 'All datasets']"
+# xpath_all_projects = "//*[text() = 'All projects']"
+# xpath_logout_link = "//li[normalize-space()='Logout']"
+# xpath_profile_button = f"//*[@title='{username}' and @type='button']"
+# xpath_popup = "//div[@id='notistack-snackbar']"
